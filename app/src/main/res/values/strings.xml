@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Anime Clash</string>
+    <string name="title_full">ANIME CLASH: LEGENDS OF RACES</string>
+    <string name="skip_intro">LEWATI INTRO</string>
+    <string name="replay_intro">Putar Ulang Intro</string>
+    <string name="victory_banner">KEMENANGAN</string>
+    <string name="defeat_banner">KALAH</string>
+    <string name="ko_banner">K.O.!</string>
+    <string name="ready_banner">SIAP...</string>
+    <string name="fight_banner">BERTARUNG!</string>
+    <string name="pause_title">PERTARUNGAN DIJEDA</string>
+</resources>

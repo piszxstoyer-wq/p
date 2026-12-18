@@ -1,0 +1,6 @@
+{
+  "name": "Anime Clash",
+  "description": "Game fighting anime 3D OpenGL ES 3.0 landscape 16:9 dengan 8 ras, 10 arena, bos multi-fase, Gacha, Toko, audio dinamis, penyimpanan offline, dan Studio AI opsional.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
